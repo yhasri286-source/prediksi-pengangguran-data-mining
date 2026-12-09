@@ -1,0 +1,19 @@
+{
+  "Linear Regression": {
+    "MAE": 1.1742264390051442,
+    "RMSE": 1.4419623050663408,
+    "R2": 0.4644530432424395,
+    "CV_R2_mean": 0.34045063465060343
+  },
+  "Random Forest": {
+    "MAE": 1.0610023121280951,
+    "RMSE": 1.3341752592063971,
+    "R2": 0.541525161049465,
+    "CV_R2_mean": 0.39359027257626517
+  },
+  "best_params_RF": {
+    "model__max_depth": 5,
+    "model__min_samples_leaf": 3,
+    "model__n_estimators": 100
+  }
+}
