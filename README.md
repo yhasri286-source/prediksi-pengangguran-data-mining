@@ -93,3 +93,19 @@ Hasil prediksi merupakan estimasi berdasarkan data yang digunakan dan bukan angk
 
 ---
 **Dibuat oleh Hasriani | S1 Informatika**
+
+
+
+## 📊 Dokumentasi Visualisasi
+
+### 1. Grafik Korelasi
+![Grafik Korelasi](project_datamining/output/korelasi.png)
+
+### 2. Distribusi Tingkat Pengangguran
+![Distribusi Pengangguran](project_datamining/output/distribusi_target.png)
+
+### 3. Aktual vs Prediksi
+![Grafik Aktual vs Prediksi](project_datamining/output/aktual_vs_prediksi.png)
+
+### 4. Feature Importance
+![Feature Importance](project_datamining/output/feature_importance.png)
